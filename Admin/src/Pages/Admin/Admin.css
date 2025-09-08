@@ -1,0 +1,13 @@
+.admin{
+    display: flex;
+}
+@media(max-width:800px){
+    .admin{
+        /* margin: 30px; */
+        flex-direction:column;
+        height:80px;
+    }
+    .divi{
+        margin-top: 5px;
+    }
+}
